@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feed · Between the Notes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="feed">
+<div class="wrap">
+
+<header class="topbar">
+<div class="logo">BETWEEN THE NOTES</div>
+<nav class="nav">
+<a href="share.html" data-page="share">SHARE</a>
+<a href="feed.html" data-page="feed">FEED</a>
+</nav>
+</header>
+
+<div class="ticker" aria-hidden="true">LIVE ON THE WALL · NEWEST NOTES · LIVE ON THE WALL · NEWEST NOTES · LIVE ON THE WALL · NEWEST NOTES</div>
+
+<section class="feed-hero">
+<h1 class="display">Songs<br><span class="outline">with stories</span></h1>
+<div style="display:flex;flex-direction:column;gap:18px;align-items:flex-end">
+<div class="filters">
+<button class="chip on" data-filter="all" type="button">ALL</button>
+<button class="chip" data-filter="loved" type="button">MOST LOVED</button>
+<button class="chip" data-filter="saved" type="button">SAVED</button>
+</div>
+<a class="btn" href="share.html">Share a song</a>
+</div>
+</section>
+
+<div id="feed-grid" class="grid">
+<div id="feed-empty" class="empty" hidden>
+<h2>No notes yet</h2>
+<p>Be the first to share a song and the message behind it.</p>
+<a class="btn" href="share.html">Share a song</a>
+</div>
+</div>
+<div id="feed-err" class="err" style="margin-top:16px"></div>
+
+</div>
+<script src="js/common.js"></script>
+<script src="js/feed.js"></script>
+</body>
+</html>

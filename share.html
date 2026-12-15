@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share a song · Between the Notes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="share">
+<div class="wrap">
+
+<header class="topbar">
+<div class="logo">BETWEEN THE NOTES</div>
+<nav class="nav">
+<a href="share.html" data-page="share">SHARE</a>
+<a href="feed.html" data-page="feed">FEED</a>
+</nav>
+</header>
+
+<div class="ticker" aria-hidden="true">SHARE A TRACK · ONE NOTE · POST IT TO THE WALL · SHARE A TRACK · ONE NOTE · POST IT TO THE WALL · SHARE A TRACK · ONE NOTE</div>
+
+<section class="hero">
+<h1 class="display">Share<br><span class="outline">a song</span></h1>
+<p class="lede">Paste a Spotify link, write the story behind it, and it goes straight to the wall.</p>
+</section>
+
+<section class="share" id="share-form">
+<div class="col">
+<div class="label">01 — TRACK</div>
+<div class="row">
+<input id="link" class="field" type="url" placeholder="open.spotify.com/track/...">
+<button id="previewBtn" class="btn" type="button">Preview</button>
+</div>
+<div id="err-link" class="err"></div>
+<div id="preview" class="preview">Song preview appears here</div>
+</div>
+
+<div class="note-panel">
+<div class="label">02 — NOTE</div>
+<textarea id="msg" class="field" rows="6" maxlength="500" placeholder="Why does this song matter to you?"></textarea>
+<div class="note-row">
+<input id="name" class="field" type="text" maxlength="40" placeholder="Your name">
+<label class="check"><input id="anon" type="checkbox">Anonymous</label>
+</div>
+<div id="err-post" class="err" style="color:var(--ink)"></div>
+<button id="postBtn" class="btn" type="button">POST TO THE WALL →</button>
+</div>
+</section>
+
+<section id="confirm" class="confirm" hidden>
+<div class="label">YOUR NOTE IS ON THE WALL</div>
+<p style="color:var(--muted)">Save this code. It's the only way to delete your post later, and it won't be shown again.</p>
+<div id="token" class="code"></div>
+<div class="row">
+<button id="copyBtn" class="btn ghost small" type="button">Copy code</button>
+<a class="btn small" href="feed.html">View the wall</a>
+</div>
+</section>
+
+</div>
+<script src="js/common.js"></script>
+<script src="js/share.js"></script>
+</body>
+</html>
